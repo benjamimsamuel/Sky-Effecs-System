@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "sunrise",
+  "name": "Sunrise",
+  "defaultState": "sunrise-calm",
+  "defaultSequence": "sunrise-calm",
+  "autoplay": true,
+  "states": {
+    "sunrise-calm": {
+      "id": "sunrise-calm",
+      "name": "Sunrise Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.045,
+        "cloudDark": 0.5,
+        "cloudLight": 0.5,
+        "cloudCover": 0.28,
+        "cloudAlpha": 8,
+        "skyTint": 0.42,
+        "skyColour1": [
+          0.34,
+          0.18,
+          0.28
+        ],
+        "skyColour2": [
+          1,
+          0.58,
+          0.32
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "sunrise-active": {
+      "id": "sunrise-active",
+      "name": "Sunrise Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0517,
+        "cloudDark": 0.5,
+        "cloudLight": 0.5,
+        "cloudCover": 0.3136,
+        "cloudAlpha": 8,
+        "skyTint": 0.42,
+        "skyColour1": [
+          0.34,
+          0.18,
+          0.28
+        ],
+        "skyColour2": [
+          1,
+          0.58,
+          0.32
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "sunrise-soft": {
+      "id": "sunrise-soft",
+      "name": "Sunrise Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0405,
+        "cloudDark": 0.45,
+        "cloudLight": 0.5,
+        "cloudCover": 0.2296,
+        "cloudAlpha": 8,
+        "skyTint": 0.42,
+        "skyColour1": [
+          0.34,
+          0.18,
+          0.28
+        ],
+        "skyColour2": [
+          1,
+          0.58,
+          0.32
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "sunrise-calm", "stateId": "sunrise-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "sunrise-active", "stateId": "sunrise-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "sunrise-soft", "stateId": "sunrise-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

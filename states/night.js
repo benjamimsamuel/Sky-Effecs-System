@@ -1,0 +1,1 @@
+export default { id: 'night', name: 'Night', parameters: { cloudCover: 0.3, cloudDark: 0.12, cloudLight: 0.08, skyTint: 0.08, skyColours: [[0.02, 0.03, 0.08], [0.08, 0.12, 0.24]], speed: 0.025, mouseInfluence: 0 } };
