@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "night",
+  "name": "Night",
+  "defaultState": "night-calm",
+  "defaultSequence": "night-calm",
+  "autoplay": true,
+  "states": {
+    "night-calm": {
+      "id": "night-calm",
+      "name": "Night Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.025,
+        "cloudDark": 0.12,
+        "cloudLight": 0.08,
+        "cloudCover": 0.3,
+        "cloudAlpha": 8,
+        "skyTint": 0.08,
+        "skyColour1": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "skyColour2": [
+          0.08,
+          0.12,
+          0.24
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "night-active": {
+      "id": "night-active",
+      "name": "Night Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0287,
+        "cloudDark": 0.12,
+        "cloudLight": 0.08,
+        "cloudCover": 0.336,
+        "cloudAlpha": 8,
+        "skyTint": 0.08,
+        "skyColour1": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "skyColour2": [
+          0.08,
+          0.12,
+          0.24
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "night-soft": {
+      "id": "night-soft",
+      "name": "Night Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0225,
+        "cloudDark": 0.108,
+        "cloudLight": 0.08,
+        "cloudCover": 0.246,
+        "cloudAlpha": 8,
+        "skyTint": 0.08,
+        "skyColour1": [
+          0.02,
+          0.03,
+          0.08
+        ],
+        "skyColour2": [
+          0.08,
+          0.12,
+          0.24
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "night-calm", "stateId": "night-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "night-active", "stateId": "night-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "night-soft", "stateId": "night-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

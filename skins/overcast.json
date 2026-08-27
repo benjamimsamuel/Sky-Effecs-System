@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "overcast",
+  "name": "Overcast",
+  "defaultState": "overcast-calm",
+  "defaultSequence": "overcast-calm",
+  "autoplay": true,
+  "states": {
+    "overcast-calm": {
+      "id": "overcast-calm",
+      "name": "Overcast Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.045,
+        "cloudDark": 0.58,
+        "cloudLight": 0.2,
+        "cloudCover": 0.62,
+        "cloudAlpha": 9.5,
+        "skyTint": 0.22,
+        "skyColour1": [
+          0.12,
+          0.14,
+          0.16
+        ],
+        "skyColour2": [
+          0.32,
+          0.35,
+          0.38
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "overcast-active": {
+      "id": "overcast-active",
+      "name": "Overcast Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0517,
+        "cloudDark": 0.58,
+        "cloudLight": 0.2,
+        "cloudCover": 0.6944,
+        "cloudAlpha": 9.5,
+        "skyTint": 0.22,
+        "skyColour1": [
+          0.12,
+          0.14,
+          0.16
+        ],
+        "skyColour2": [
+          0.32,
+          0.35,
+          0.38
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "overcast-soft": {
+      "id": "overcast-soft",
+      "name": "Overcast Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0405,
+        "cloudDark": 0.522,
+        "cloudLight": 0.2,
+        "cloudCover": 0.5084,
+        "cloudAlpha": 9.5,
+        "skyTint": 0.22,
+        "skyColour1": [
+          0.12,
+          0.14,
+          0.16
+        ],
+        "skyColour2": [
+          0.32,
+          0.35,
+          0.38
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "overcast-calm", "stateId": "overcast-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "overcast-active", "stateId": "overcast-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "overcast-soft", "stateId": "overcast-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

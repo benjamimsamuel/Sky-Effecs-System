@@ -1,0 +1,1 @@
+export default { id: 'rain', name: 'Rain', parameters: { cloudCover: 0.72, cloudDark: 0.68, cloudLight: 0.2, cloudAlpha: 10.5, skyTint: 0.18, skyColours: [[0.08, 0.11, 0.14], [0.26, 0.3, 0.34]], speed: 0.07, mouseInfluence: 0 } };

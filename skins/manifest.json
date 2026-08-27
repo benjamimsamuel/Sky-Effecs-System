@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "skins": [
+    { "id": "clear", "name": "Clear", "file": "clear.json" },
+    { "id": "day", "name": "Day", "file": "day.json" },
+    { "id": "night", "name": "Night", "file": "night.json" },
+    { "id": "sunrise", "name": "Sunrise", "file": "sunrise.json" },
+    { "id": "sunset", "name": "Sunset", "file": "sunset.json" },
+    { "id": "rain", "name": "Rain", "file": "rain.json" },
+    { "id": "storm", "name": "Storm", "file": "storm.json" },
+    { "id": "overcast", "name": "Overcast", "file": "overcast.json" }
+  ]
+}

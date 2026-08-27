@@ -1,0 +1,60 @@
+export const CONFIG = Object.freeze({
+    canvas: {
+        editorId: 'editorCanvas',
+        visualizerId: 'visualizerCanvas',
+        webglContextNames: ['webgl', 'experimental-webgl'],
+        contextAttributes: Object.freeze({ antialias: false, alpha: false, depth: false, stencil: false }),
+    },
+    input: {
+        initialX: 0.5,
+        initialY: 0.5,
+        mouseInfluence: 0.12,
+        touchListenerOptions: Object.freeze({ passive: true }),
+    },
+    rendering: {
+        timeScale: 0.001,
+        fullscreenQuad: Object.freeze([-1, -1, 1, -1, -1, 1, 1, 1]),
+    },
+    environment: {
+        defaultState: 'clear',
+        transition: Object.freeze({ duration: 1000, delay: 0, easing: 'easeInOutCubic' }),
+        timeline: Object.freeze({
+            defaultStateDuration: 10,
+            defaultTransition: Object.freeze({ duration: 2, delay: 0, easing: 'easeInOutCubic' }),
+            autoAdvance: true,
+            limits: Object.freeze({
+                stateDuration: Object.freeze({ min: 0, max: 3600, step: 0.1 }),
+                transitionDuration: Object.freeze({ min: 0, max: 120, step: 0.1 }),
+                transitionDelay: Object.freeze({ min: 0, max: 120, step: 0.1 }),
+            }),
+        }),
+        overrides: Object.freeze({}),
+        limits: Object.freeze({
+            cloudScale: Object.freeze({ min: 0.25, max: 4, step: 0.05 }),
+            speed: Object.freeze({ min: 0, max: 0.5, step: 0.005 }),
+            cloudDark: Object.freeze({ min: 0, max: 1, step: 0.01 }),
+            cloudLight: Object.freeze({ min: 0, max: 1, step: 0.01 }),
+            cloudCover: Object.freeze({ min: 0, max: 1, step: 0.01 }),
+            cloudAlpha: Object.freeze({ min: 0, max: 20, step: 0.1 }),
+            skyTint: Object.freeze({ min: 0, max: 1, step: 0.01 }),
+            mouseInfluence: Object.freeze({ min: 0, max: 0.5, step: 0.01 }),
+        }),
+    },
+    shader: {
+        cloudScale: 1.1, speed: 0.05, cloudDark: 0.5, cloudLight: 0.3, cloudCover: 0.2, cloudAlpha: 8.0, skyTint: 0.5,
+        skyColour1: Object.freeze([0.2, 0.4, 0.6]), skyColour2: Object.freeze([0.4, 0.7, 1.0]), cloudColour: Object.freeze([1.1, 1.1, 0.9]),
+        matrix: Object.freeze([1.6, 1.2, -1.2, 1.6]),
+        fbm: Object.freeze({ iterations: 7, initialAmplitude: 0.1, amplitudeMultiplier: 0.4 }),
+        detailR: Object.freeze({ iterations: 8, initialWeight: 0.8, weightMultiplier: 0.7 }),
+        detailF: Object.freeze({ iterations: 8, initialWeight: 0.7, weightMultiplier: 0.6 }),
+        detailC: Object.freeze({ iterations: 7, initialWeight: 0.4, weightMultiplier: 0.6, timeMultiplier: 2.0, scaleMultiplier: 2.0 }),
+        detailC1: Object.freeze({ iterations: 7, initialWeight: 0.4, weightMultiplier: 0.6, timeMultiplier: 3.0, scaleMultiplier: 3.0 }),
+    },
+    messages: Object.freeze({
+        unsupported: 'WebGL is not supported by this browser.',
+        compilePrefix: 'Critical GPU pipeline compilation error: ',
+        shaderCompilePrefix: 'Critical GPU pipeline compilation error: ',
+        programLinkPrefix: 'Critical GPU pipeline link error: ',
+        canvasMissing: 'Required canvas element was not found.',
+    }),
+});

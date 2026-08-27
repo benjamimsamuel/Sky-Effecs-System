@@ -1,0 +1,1 @@
+export default { id: 'sunrise', name: 'Sunrise', parameters: { cloudCover: 0.28, skyTint: 0.42, skyColours: [[0.34, 0.18, 0.28], [1, 0.58, 0.32]], cloudLight: 0.5, speed: 0.045, mouseInfluence: 0 } };

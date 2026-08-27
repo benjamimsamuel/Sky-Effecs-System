@@ -1,0 +1,1 @@
+export default { id: 'storm', name: 'Storm', parameters: { cloudCover: 0.88, cloudDark: 0.85, cloudLight: 0.28, cloudAlpha: 13, skyTint: 0.1, skyColours: [[0.015, 0.018, 0.03], [0.12, 0.14, 0.18]], speed: 0.11, mouseInfluence: 0 } };

@@ -1,0 +1,1 @@
+export default { id: 'overcast', name: 'Overcast', parameters: { cloudCover: 0.62, cloudDark: 0.58, cloudLight: 0.2, cloudAlpha: 9.5, skyTint: 0.22, skyColours: [[0.12, 0.14, 0.16], [0.32, 0.35, 0.38]], speed: 0.045, mouseInfluence: 0 } };

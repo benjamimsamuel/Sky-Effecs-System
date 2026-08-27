@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "storm",
+  "name": "Storm",
+  "defaultState": "storm-calm",
+  "defaultSequence": "storm-calm",
+  "autoplay": true,
+  "states": {
+    "storm-calm": {
+      "id": "storm-calm",
+      "name": "Storm Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.11,
+        "cloudDark": 0.85,
+        "cloudLight": 0.28,
+        "cloudCover": 0.88,
+        "cloudAlpha": 13,
+        "skyTint": 0.1,
+        "skyColour1": [
+          0.015,
+          0.018,
+          0.03
+        ],
+        "skyColour2": [
+          0.12,
+          0.14,
+          0.18
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "storm-active": {
+      "id": "storm-active",
+      "name": "Storm Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.1265,
+        "cloudDark": 0.85,
+        "cloudLight": 0.28,
+        "cloudCover": 0.9856,
+        "cloudAlpha": 13,
+        "skyTint": 0.1,
+        "skyColour1": [
+          0.015,
+          0.018,
+          0.03
+        ],
+        "skyColour2": [
+          0.12,
+          0.14,
+          0.18
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "storm-soft": {
+      "id": "storm-soft",
+      "name": "Storm Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.099,
+        "cloudDark": 0.765,
+        "cloudLight": 0.28,
+        "cloudCover": 0.7216,
+        "cloudAlpha": 13,
+        "skyTint": 0.1,
+        "skyColour1": [
+          0.015,
+          0.018,
+          0.03
+        ],
+        "skyColour2": [
+          0.12,
+          0.14,
+          0.18
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "storm-calm", "stateId": "storm-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "storm-active", "stateId": "storm-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "storm-soft", "stateId": "storm-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

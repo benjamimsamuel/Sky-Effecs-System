@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visualizer for procedural cloud skins and environmental states.">
+    <title>Cloud Effect Visualizer</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="visualizer-page">
+    <canvas id="visualizerCanvas" aria-label="Procedural cloud visualizer"></canvas>
+    <section class="visualizer-controls" aria-label="Cloud visualizer controls">
+        <label for="skinSelect">Skin
+            <select id="skinSelect"></select>
+        </label>
+        <label for="stateSelect">State
+            <select id="stateSelect"></select>
+        </label>
+        <label class="inline-control"><input id="autoplay" type="checkbox" checked> Auto-play states</label>
+        <button id="loadSkin" type="button">Load Skin</button>
+        <input id="skinFile" type="file" accept="application/json,.json" hidden>
+        <a href="editor.html" aria-label="Open Cloud Skin Editor">Open Editor</a>
+        <span id="skinStatus" role="status">Preparing preview…</span>
+        <span id="timelineStatus" aria-live="off"></span>
+    </section>
+    <script type="module" src="js/visualizer.js"></script>
+</body>
+</html>

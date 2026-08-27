@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "day",
+  "name": "Day",
+  "defaultState": "day-calm",
+  "defaultSequence": "day-calm",
+  "autoplay": true,
+  "states": {
+    "day-calm": {
+      "id": "day-calm",
+      "name": "Day Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.05,
+        "cloudDark": 0.5,
+        "cloudLight": 0.3,
+        "cloudCover": 0.24,
+        "cloudAlpha": 8,
+        "skyTint": 0.5,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "day-active": {
+      "id": "day-active",
+      "name": "Day Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0575,
+        "cloudDark": 0.5,
+        "cloudLight": 0.3,
+        "cloudCover": 0.2688,
+        "cloudAlpha": 8,
+        "skyTint": 0.5,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "day-soft": {
+      "id": "day-soft",
+      "name": "Day Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.045,
+        "cloudDark": 0.45,
+        "cloudLight": 0.3,
+        "cloudCover": 0.1968,
+        "cloudAlpha": 8,
+        "skyTint": 0.5,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "day-calm", "stateId": "day-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "day-active", "stateId": "day-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "day-soft", "stateId": "day-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

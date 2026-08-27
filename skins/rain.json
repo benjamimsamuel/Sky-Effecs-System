@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "rain",
+  "name": "Rain",
+  "defaultState": "rain-calm",
+  "defaultSequence": "rain-calm",
+  "autoplay": true,
+  "states": {
+    "rain-calm": {
+      "id": "rain-calm",
+      "name": "Rain Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.07,
+        "cloudDark": 0.68,
+        "cloudLight": 0.2,
+        "cloudCover": 0.72,
+        "cloudAlpha": 10.5,
+        "skyTint": 0.18,
+        "skyColour1": [
+          0.08,
+          0.11,
+          0.14
+        ],
+        "skyColour2": [
+          0.26,
+          0.3,
+          0.34
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "rain-active": {
+      "id": "rain-active",
+      "name": "Rain Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0805,
+        "cloudDark": 0.68,
+        "cloudLight": 0.2,
+        "cloudCover": 0.8064,
+        "cloudAlpha": 10.5,
+        "skyTint": 0.18,
+        "skyColour1": [
+          0.08,
+          0.11,
+          0.14
+        ],
+        "skyColour2": [
+          0.26,
+          0.3,
+          0.34
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "rain-soft": {
+      "id": "rain-soft",
+      "name": "Rain Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.063,
+        "cloudDark": 0.612,
+        "cloudLight": 0.2,
+        "cloudCover": 0.5904,
+        "cloudAlpha": 10.5,
+        "skyTint": 0.18,
+        "skyColour1": [
+          0.08,
+          0.11,
+          0.14
+        ],
+        "skyColour2": [
+          0.26,
+          0.3,
+          0.34
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "rain-calm", "stateId": "rain-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "rain-active", "stateId": "rain-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "rain-soft", "stateId": "rain-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}

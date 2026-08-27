@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "type": "cloud-skin",
+  "id": "clear",
+  "name": "Clear",
+  "defaultState": "clear-calm",
+  "defaultSequence": "clear-calm",
+  "autoplay": true,
+  "states": {
+    "clear-calm": {
+      "id": "clear-calm",
+      "name": "Clear Calm",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.035,
+        "cloudDark": 0.2,
+        "cloudLight": 0.15,
+        "cloudCover": 0.08,
+        "cloudAlpha": 8,
+        "skyTint": 0.35,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "clear-active": {
+      "id": "clear-active",
+      "name": "Clear Active",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0403,
+        "cloudDark": 0.2,
+        "cloudLight": 0.15,
+        "cloudCover": 0.0896,
+        "cloudAlpha": 8,
+        "skyTint": 0.35,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    },
+    "clear-soft": {
+      "id": "clear-soft",
+      "name": "Clear Soft",
+      "parameters": {
+        "cloudScale": 1.1,
+        "speed": 0.0315,
+        "cloudDark": 0.18,
+        "cloudLight": 0.15,
+        "cloudCover": 0.0656,
+        "cloudAlpha": 8,
+        "skyTint": 0.35,
+        "skyColour1": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "skyColour2": [
+          0.4,
+          0.7,
+          1
+        ],
+        "cloudColour": [
+          1.1,
+          1.1,
+          0.9
+        ],
+        "mouseInfluence": 0
+      }
+    }
+  },
+  "sequence": [
+    { "id": "clear-calm", "stateId": "clear-calm", "duration": 10, "transition": { "duration": 2, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "clear-active", "stateId": "clear-active", "duration": 8, "transition": { "duration": 1.5, "delay": 0, "easing": "easeInOutCubic" } },
+    { "id": "clear-soft", "stateId": "clear-soft", "duration": 7, "transition": { "duration": 2.5, "delay": 0, "easing": "easeInOutCubic" } }
+  ]
+}
